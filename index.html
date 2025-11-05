@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta http-equiv="content-type" content="text/html; charset=utf-8" />
+        <title>kalkulator</title>
+
+    </head>
+    <body>
+        <input type="text" name="bilangan1" id="bilangan1" value="" placeholder="masukan bil 1" />
+        <input type="text" name="bilangan 2" id="bilangan2" value="" placeholder="masukan bil 2 " />
+        <button onclick="kali()">X</button>
+        <button onclick="tambah()">+</button>
+        <button onclick="kurang()">-</button>
+        <button onclick="bagi()">/</button>
+        <input type="text" name="hasil" id="hasil" value="" placeholder="hasil" />
+        <script type="text/javascript" charset="utf-8">
+            function kali(){
+                let bilangan1 = document.getElementById("bilangan1").value;
+                let bilangan2 = document.getElementById("bilangan2").value;
+                let hasil = document.getElementById("hasil");
+                let hasil_tambah = bilangan1 * bilangan2;
+                hasil.value = hasil_tambah;
+            }
+            function tambah(){
+                let bilangan1 = document.getElementById("bilangan1").value;
+                let bilangan2 = document.getElementById("bilangan2").value;
+                let hasil = document.getElementById("hasil");
+                let hasil_tambah = parseInt(bilangan1) + parseInt(bilangan2);
+                hasil.value = hasil_tambah;
+            }
+             function kurang(){
+                let bilangan1 = document.getElementById("bilangan1").value;
+                let bilangan2 = document.getElementById("bilangan2").value;
+                let hasil = document.getElementById("hasil");
+                let hasil_tambah = parseInt (bilangan1) - parseInt(bilangan2);
+                hasil.value = hasil_tambah;
+             }
+              function bagi(){
+                let bilangan1 = document.getElementById("bilangan1").value;
+                let bilangan2 = document.getElementById("bilangan2").value;
+                let hasil = document.getElementById("hasil");
+                let hasil_tambah = parseInt (bilangan1) / parseInt(bilangan2);
+                hasil.value = hasil_tambah;
+              }
+        </script>
+    </body>
+</html>
